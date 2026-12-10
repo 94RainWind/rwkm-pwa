@@ -2,8 +2,8 @@
   "name": "Three Wheels Kilo Taxi Meter",
   "short_name": "RW KM Meter",
   "description": "GPS and Trip Meter for Three Wheels Kilo Taxi",
-  "start_url": "https://rwkmrecorder.blogspot.com/",
-  "scope": "https://rwkmrecorder.blogspot.com/",
+  "start_url": "./",
+  "scope": "./",
   "display": "standalone",
   "orientation": "any",
   "background_color": "#0f172a",
@@ -11,15 +11,15 @@
   "dir": "ltr",
   "icons": [
     {
-      "src": "https://rwkmrecorder.blogspot.com/favicon.ico",
+      "src": "./icon-192.png",
       "sizes": "192x192",
-      "type": "image/x-icon",
+      "type": "image/png",
       "purpose": "any"
     },
     {
-      "src": "https://rwkmrecorder.blogspot.com/favicon.ico",
+      "src": "./icon-512.png",
       "sizes": "512x512",
-      "type": "image/x-icon",
+      "type": "image/png",
       "purpose": "any"
     }
   ]
